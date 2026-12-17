@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: jiter
-  version: "0.19.0"
+  version: "0.20.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,10 +10,10 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/jiter-${{ version }}.tar.gz
-  sha256: ba3064f8be276d7cfb83c2fb85c858be533da2c2f80f9b048c3781b45a57a195
+  sha256: 948631fbd1bd964a076dc39d6356bc6effb2b274c9f8b9ea214bb9040d6d2513
 
 build:
-  number: 2
+  number: 0
   skip: python.endswith("t")
   script:
     env:
